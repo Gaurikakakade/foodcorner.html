@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Food Corner - Food Menu</title>
+</head>
+
+<body>
+
+    <!-- Header and Logo -->
+    <header>
+
+        <center>
+
+            <!-- Food Corner Logo -->
+            <img
+                src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='320' height='160'><circle cx='160' cy='80' r='72' fill='white' stroke='black' stroke-width='5'/><text x='160' y='65' text-anchor='middle' font-size='25' font-family='Arial' font-weight='bold'>FOOD</text><text x='160' y='95' text-anchor='middle' font-size='25' font-family='Arial' font-weight='bold'>CORNER</text><text x='88' y='45' font-size='25'>🍕</text><text x='218' y='120' font-size='25'>🍴</text></svg>"
+                alt="Food Corner Logo"
+                width="320">
+
+            <br>
+
+            <!-- Navigation Bar -->
+            <nav>
+
+                <a href="#" onclick="showPage('home')">Home</a> |
+                <a href="#" onclick="showPage('menu')">Menu</a> |
+                <a href="#" onclick="showPage('special')">Today's Special</a> |
+                <a href="#" onclick="showPage('contact')">Contact</a> |
+                <a href="#" onclick="showPage('reservation')">Reservation</a>
+
+            </nav>
+
+        </center>
+
+    </header>
+
+    <hr>
+
+
+    <!-- HOME PAGE -->
+    <section id="home">
+
+        <center>
+
+            <marquee>
+                <h2>Welcome To Food Corner Restaurant</h2>
+            </marquee>
+
+            <img
+                src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4"
+                alt="Food Corner Restaurant"
+                width="600">
+
+        </center>
+
+        <h2>About Food Corner</h2>
+
+        <p>
+            * Welcome to <b>Food Corner</b>, a place where delicious food
+            meets a wonderful dining experience.
+        </p>
+
+        <p>
+           * We serve freshly prepared food using quality ingredients.
+            Our menu includes pizzas, burgers, pasta, desserts and
+            many more delicious dishes.
+        </p>
+
+        <p>
+           * Come with your family and friends and enjoy
+            <b>Delicious Food, Happy Moments!</b>
+        </p>
+
+    </section>
+
+
+    <!-- MENU PAGE -->
+    <section id="menu" style="display:none;">
+
+        <h2> Food Menu</h2>
+
+        <table border="1" cellpadding="10">
+
+            <tr>
+                <th>Food Item</th>
+                <th>Category</th>
+                <th>Price</th>
+            </tr>
+
+            <tr>
+                <td>Pizza</td>
+                <td>Main Course</td>
+                <td>₹250</td>
+            </tr>
+
+            <tr>
+                <td>Burger</td>
+                <td>Fast Food</td>
+                <td>₹150</td>
+            </tr>
+
+            <tr>
+                <td>Pasta</td>
+                <td>Main Course</td>
+                <td>₹200</td>
+            </tr>
+
+            <tr>
+                <td>Ice Cream</td>
+                <td>Dessert</td>
+                <td>₹100</td>
+            </tr>
+
+            <tr>
+                <td>French Fries</td>
+                <td>Fast Food</td>
+                <td>₹120</td>
+            </tr>
+
+            <tr>
+                <td>Cold Coffee</td>
+                <td>Beverage</td>
+                <td>₹90</td>
+            </tr>
+
+        </table>
+
+
+        <h2>Popular Dishes</h2>
+
+        <ul>
+            <li>Cheese Pizza</li>
+            <li>Veg Burger</li>
+            <li>Italian Pasta</li>
+            <li>Crispy French Fries</li>
+            <li>Chocolate Ice Cream</li>
+            <li>Cold Coffee</li>
+        </ul>
+
+    </section>
+
+
+    <!-- TODAY'S SPECIAL PAGE -->
+    <section id="special" style="display:none;">
+
+        <h2>Today's Special</h2>
+
+        <h3>Special Cheese Pizza</h3>
+
+        <p>
+            Enjoy our delicious <b>Special Cheese Pizza</b>
+            with extra cheese and fresh toppings.
+        </p>
+
+        <p>
+            <b>Special Price: ₹199 only!</b>
+        </p>
+
+        <img
+            src="https://images.unsplash.com/photo-1574071318508-1cdbab80d002"
+            alt="Special Pizza"
+            width="400">
+
+    </section>
+
+
+    <!-- CONTACT PAGE -->
+    <section id="contact" style="display:none;">
+
+        <h2>Contact Details</h2>
+
+        <p>
+            <b>Restaurant Name:</b> Food Corner
+        </p>
+
+        <p>
+            <b>Address:</b> Karve Nagar, Pune, Maharashtra
+        </p>
+
+        <p>
+            <b>Mobile:</b> +91 8421424524
+        </p>
+
+        <p>
+            <b>Email:</b> foodcorner@gmail.com
+        </p>
+
+        <p>
+            <b>Opening Hours:</b> 10:00 AM to 10:00 PM
+        </p>
+
+    </section>
+
+
+    <!-- RESERVATION PAGE -->
+    <section id="reservation" style="display:none;">
+
+        <h2>Table Reservation Form</h2>
+
+        <form>
+
+            <label>Name:</label>
+            <input type="text" name="name">
+
+            <br><br>
+
+            <label>Mobile:</label>
+            <input type="tel" name="mobile">
+
+            <br><br>
+
+            <label>Number of Persons:</label>
+            <input type="number" name="persons">
+
+            <br><br>
+
+            <label>Date:</label>
+            <input type="date" name="date">
+
+            <br><br>
+
+            <label>Food Preference:</label>
+
+            <br>
+
+            <input type="radio" name="food" value="veg">
+            Veg
+
+            <input type="radio" name="food" value="nonveg">
+            Non-Veg
+
+            <br><br>
+
+            <input type="submit" value="Submit Reservation">
+
+        </form>
+
+    </section>
+
+
+
+
+    <!-- JavaScript for Navbar -->
+    <script>
+
+        function showPage(pageName) {
+
+            document.getElementById("home").style.display = "none";
+
+            document.getElementById("menu").style.display = "none";
+
+            document.getElementById("special").style.display = "none";
+
+            document.getElementById("contact").style.display = "none";
+
+            document.getElementById("reservation").style.display = "none";
+
+            document.getElementById(pageName).style.display = "block";
+
+        }
+
+    </script>
+
+</body>
+
+</html>
